@@ -1,0 +1,5 @@
+{
+  "name": "Instant README",
+  "description": "A high-utility tool for developers that analyzes code logic and automatically generates professional, high-quality README.md files. Save hours of technical writing by letting Gemini analyze your project structure, installation steps, and features.",
+  "requestFramePermissions": []
+}
